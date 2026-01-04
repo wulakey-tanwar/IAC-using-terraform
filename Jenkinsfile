@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/your-username/aws-devops-jenkins.git'
+                    url: 'https://github.com/wulakey-tanwar/IAC-using-terraform.git'
             }
         }
 
